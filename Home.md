@@ -2,7 +2,7 @@ Welcome to the LlamApprenticeship wiki!
 
 # Contributing
 1. Fork the project locally and work with your own feature branch
-2. Reply to an open issue with your interest to work in it 
+2. Reply to an [open issue](https://github.com/salgadev/LlamApprenticeship/issues) with your interest to work in it 
 3. Code, test and provide updates in the original issue and discord chat
 4. Get the code is reviewed by the team and work on revisions
 5. Create a pull request 
