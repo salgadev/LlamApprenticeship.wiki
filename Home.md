@@ -1,10 +1,11 @@
 Welcome to the LlamApprenticeship wiki!
 
 # Contributing
-1. Clone the project locally and work with your own feature branch
+1. Fork the project locally and work with your own feature branch
 2. Reply to an open issue with your interest to work in it 
-3. Code, test and provide updates using the issue
-4. Create a pull request once the code is reviewed by the team
+3. Code, test and provide updates in the original issue and discord chat
+4. Get the code is reviewed by the team and work on revisions
+5. Create a pull request 
 
 # Tech Stack
 You may need an account for each service. 
